@@ -18,10 +18,6 @@ __pycache__/
 
 # Keep build inputs, exclude packaged games and generated file orders
 /Build/*
-!/Build/Wasm/
 !/Build/Windows/
-/Build/Wasm/*
-!/Build/Wasm/Template/
-!/Build/Wasm/PipelinePrewarm/
 /Build/Windows/*
 !/Build/Windows/Application.ico

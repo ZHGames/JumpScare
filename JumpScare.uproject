@@ -1,31 +1,27 @@
 {
-	"FileVersion": 3,
-	"EngineAssociation": "{81E03611-4938-88FC-DAEA-55BE20745BFF}",
-	"Plugins": [
-		{
-			"Name": "PythonScriptPlugin",
-			"Enabled": true,
-			"TargetAllowList": [
-				"Editor"
-			]
-		},
-		{
-			"Name": "EditorScriptingUtilities",
-			"Enabled": true,
-			"TargetAllowList": [
-				"Editor"
-			]
-		},
-		{
-			"Name": "GhostWeb",
-			"Enabled": true
-		}
-	],
-	"Modules": [
-		{
-			"Name": "GhostRushRuntime",
-			"Type": "Runtime",
-			"LoadingPhase": "Default"
-		}
-	]
+  "FileVersion": 3,
+  "EngineAssociation": "{81E03611-4938-88FC-DAEA-55BE20745BFF}",
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "GhostRushRuntime",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
 }

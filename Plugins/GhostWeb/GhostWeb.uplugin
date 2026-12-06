@@ -1,9 +1,0 @@
-{
-  "FileVersion": 3,
-  "Version": 1,
-  "VersionName": "1.0",
-  "FriendlyName": "GhostRush browser video compatibility",
-  "Description": "Preserves the original relief-video state machine using browser video on Wasm.",
-  "CanContainContent": false,
-  "Modules": [{"Name":"GhostWeb","Type":"Runtime","LoadingPhase":"PostEngineInit"}]
-}
