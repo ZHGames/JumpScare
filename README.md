@@ -9,6 +9,12 @@
 - 出口解锁、开门交互及通关流程。
 - 主菜单、暂停菜单与通关后视频播放。
 
+## JumpScare Windows运行包
+
+Windows 64 位版本，无需安装 Unreal Engine。下载 `THE LAST LIGHT.7z`，完整解压后进入 `THE LAST LIGHT` 文件夹，双击 `THE LAST LIGHT.exe` 启动游戏。请保留解压后的完整目录结构。
+
+[下载 Windows 运行包（约 56 MB）](https://github.com/ZHGames/JumpScare/releases/download/windows-build-20261206/THE.LAST.LIGHT.7z) · [发布页面](https://github.com/ZHGames/JumpScare/releases/tag/windows-build-20261206)
+
 ## JumpScare网页版运行包
 
 已打包的浏览器运行版本，无需安装 Unreal Engine。下载 `Upload.zip` 后解压并部署到支持 WebGPU 及所需响应头的 Web 服务器，通过浏览器访问；不能直接双击 HTML 文件运行。
@@ -23,7 +29,7 @@
 | 引擎版本 | Unreal Engine 5.9 |
 | 开发环境 | Windows，需安装 Unreal C++ 编译工具链 |
 
-## 启动
+## 工程启动
 
 1. 下载或克隆项目。
 2. 右键 `JumpScare.uproject`，选择“切换 Unreal Engine 版本”，关联本机 UE 5.9。
