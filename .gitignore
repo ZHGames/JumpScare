@@ -16,8 +16,5 @@ __pycache__/
 .env.*
 !.env.example
 
-# Keep build inputs, exclude packaged games and generated file orders
-/Build/*
-!/Build/Windows/
-/Build/Windows/*
-!/Build/Windows/Application.ico
+# Generated build output
+/Build/
