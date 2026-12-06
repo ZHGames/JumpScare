@@ -1,0 +1,27 @@
+# Unreal generated data (including plugins)
+.vs/
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Backups/
+BuildEvidence/
+__pycache__/
+*.pyc
+*.sln
+*.slnx
+*.VC.db
+*.log
+.env
+.env.*
+!.env.example
+
+# Keep build inputs, exclude packaged games and generated file orders
+/Build/*
+!/Build/Wasm/
+!/Build/Windows/
+/Build/Wasm/*
+!/Build/Wasm/Template/
+!/Build/Wasm/PipelinePrewarm/
+/Build/Windows/*
+!/Build/Windows/Application.ico
