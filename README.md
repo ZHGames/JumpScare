@@ -9,6 +9,12 @@
 - 出口解锁、开门交互及通关流程。
 - 主菜单、暂停菜单与通关后视频播放。
 
+## JumpScare网页版运行包
+
+已打包的浏览器运行版本，无需安装 Unreal Engine。下载 `Upload.zip` 后解压并部署到支持 WebGPU 及所需响应头的 Web 服务器，通过浏览器访问；不能直接双击 HTML 文件运行。
+
+[下载运行包（Upload.zip，约 98 MB）](https://github.com/ZHGames/JumpScare/releases/download/web-build-20261206/Upload.zip) · [发布页面](https://github.com/ZHGames/JumpScare/releases/tag/web-build-20261206)
+
 ## 版本与环境
 
 | 项目 | 版本 / 要求 |
