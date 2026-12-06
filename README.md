@@ -1,12 +1,12 @@
-# JumpScare / THE LAST LIGHT
+# JumpScare
 
-基于 Unreal Engine 的第一人称走廊恐怖游戏。该仓库整理自 GhostRush59 项目，保留原工程名称 `GhostRush55.uproject`，以保持模块和资源引用一致。
+基于 Unreal Engine 的第一人称走廊恐怖游戏。该仓库整理自 GhostRush59 项目，工程文件、构建目标及游戏显示名称已统一为 `JumpScare`；内部模块和资源路径保留，以保持引用一致。
 
 ## 打开项目
 
 1. 安装与项目匹配的 Unreal Engine 5.9，以及 C++ 编译工具链。
-2. 右键 `GhostRush55.uproject`，选择切换引擎版本，关联本机引擎。工程当前保存的是原机器的引擎注册标识。
-3. 生成项目文件并编译 `GhostRush55Editor`，或打开工程后按提示编译。
+2. 右键 `JumpScare.uproject`，选择切换引擎版本，关联本机引擎。工程当前保存的是原机器的引擎注册标识。
+3. 生成项目文件并编译 `JumpScareEditor`，或打开工程后按提示编译。
 4. 打开 `/Game/Maps/GhostCorridor`，点击运行。
 
 操作：WASD 移动，鼠标环顾，E 交互。

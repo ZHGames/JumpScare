@@ -1,7 +1,7 @@
 using UnrealBuildTool;
-public class GhostRush55EditorTarget : TargetRules
+public class JumpScareEditorTarget : TargetRules
 {
-    public GhostRush55EditorTarget(TargetInfo Target) : base(Target)
+    public JumpScareEditorTarget(TargetInfo Target) : base(Target)
     {
         Type = TargetType.Editor;
         DefaultBuildSettings = BuildSettingsVersion.V8;

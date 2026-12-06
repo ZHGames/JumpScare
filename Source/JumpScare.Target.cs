@@ -1,7 +1,7 @@
 using UnrealBuildTool;
-public class GhostRush55Target : TargetRules
+public class JumpScareTarget : TargetRules
 {
-    public GhostRush55Target(TargetInfo Target) : base(Target)
+    public JumpScareTarget(TargetInfo Target) : base(Target)
     {
         Type = TargetType.Game;
         DefaultBuildSettings = BuildSettingsVersion.V8;
